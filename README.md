@@ -8,11 +8,13 @@ docker
 ㄴㄴconf
 ㄴㄴwww
 ㄴnginx
-ㄴㄴdefault.conf
-php
-ㄴDockerfile
+ㄴㄴtemplates
+ㄴㄴㄴdefault.conf.template
+ㄴphp
+ㄴㄴDockerfile
 src
-ㄴindex.php
+ㄴindex.php       # 웹 루트
+.env.example
 composer.json
 docker-compose.yml
 ```
