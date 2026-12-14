@@ -1,6 +1,6 @@
 # web-1
 
-Docker Compose로 구성한 nginx + php 8.4 + MariaDB 개인 웹 서버입니다. Let's Encrypt(Certbot) 와일드카드 인증서로 HTTPS를 적용합니다.
+Docker Compose로 구성한 nginx + php 8.4 + MariaDB 개인 웹 서버입니다. Let's Encrypt(Certbot)를 이용한 SSL 설치를 할 수 있습니다.
 ```
 # 디렉토리
 docker
