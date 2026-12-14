@@ -1,1 +1,48 @@
-# nginx-php84-maria-docker
+# web-1
+
+Docker Compose로 구성한 nginx + php 8.4 + MariaDB 개인 웹 서버입니다. Let's Encrypt(Certbot) 와일드카드 인증서로 HTTPS를 적용합니다.
+```
+# 디렉토리
+docker
+ㄴcertbot
+ㄴㄴconf
+ㄴㄴwww
+ㄴnginx
+ㄴㄴdefault.conf
+php
+ㄴDockerfile
+src
+ㄴindex.php
+composer.json
+docker-compose.yml
+```
+## 설치 가이드
+
+```
+# 1. 저장소 다운로드
+git clone https://github.com/xeoa0516/nginx-php84-maria-docker.git
+cd nginx-php84-maria-docker
+```
+
+```
+2. .env.example -> .env로 복제 후 사용자에게 맞게 수정
+DOMAIN=changeme
+DB_ROOT_PASSWORD=changeme
+DB_NAME=changeme
+DB_USER=changeme
+DB_PASSWORD=changeme
+```
+
+```
+3. SSL 인증서 발급
+example.com, *.example.com -> 자신의 도메인으로 변경
+테스트 명령어
+docker compose run --rm certbot certonly --manual --preferred-challenges dns -d example.com -d "*.example.com" --dry-run
+실전 명령어
+docker compose run --rm certbot certonly --manual --preferred-challenges dns -d example.com -d "*.example.com"
+```
+
+```
+4. 도커 실행
+docker compose up -d --build
+```
