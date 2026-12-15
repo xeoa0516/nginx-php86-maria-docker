@@ -50,4 +50,4 @@ docker compose up -d --build
 ```
 
 ## 버그 및 추가 건의 사항 -> [Issues](https://github.com/xeoa0516/nginx-php84-maria-docker/issues)
-## 적용했으면 좋은 기능 -> [Pull Requests](https://github.com/xeoa0516/nginx-php84-maria-docker/pulls)
+## 코드 구현이 되어 있고, 적용이 되었으면 좋은 기능 -> [Pull Requests](https://github.com/xeoa0516/nginx-php84-maria-docker/pulls)
