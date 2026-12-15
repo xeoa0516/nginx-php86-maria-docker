@@ -22,8 +22,8 @@ docker-compose.yml
 
 ```
 # 1. 저장소 다운로드
-git clone https://github.com/xeoa0516/nginx-php84-maria-docker.git
-cd nginx-php84-maria-docker
+git clone https://github.com/xeoa0516/nginx-php86-maria-docker.git
+cd nginx-php86-maria-docker
 ```
 
 ```
